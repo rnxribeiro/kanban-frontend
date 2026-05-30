@@ -1,0 +1,296 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    background: linear-gradient(90deg, #E9E6F4, #FAFAFC);
+    padding: 32px;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* HEADER */
+
+.header{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.header-logo{
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(
+        135deg,
+        #8B5CF6,
+        #6366F1
+    );
+
+    color: #fff;
+    font-size: 24px;
+
+    box-shadow: 0 8px 20px rgba(139, 92, 246, 0.25);
+}
+
+.header-content h1{
+    font-size: 2rem;
+    font-weight: 700;
+    color: #0F172A;
+}
+
+.header-content p{
+    color: #64748B;
+    margin-top: 4px;
+}
+
+/* KANBAN */
+
+.kanban{
+    display: flex;
+    gap: 14px;
+    width: 100%;
+    height: calc(100vh - 150px);
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.kanban-column{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    background-color: #F6F8FC;
+    border-radius: 12px;
+
+    min-width: 300px;
+    padding: 12px;
+
+    position: relative;
+
+    box-shadow:
+        0 10px 15px -3px rgba(0,0,0,0.08),
+        0 4px 6px -4px rgba(0,0,0,0.08);
+}
+
+.kanban-column::after{
+    content: '';
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 5px;
+}
+
+.kanban-column[data-id="1"]::after{
+    background-color: #F35E77;
+}
+
+.kanban-column[data-id="2"]::after{
+    background-color: #8451DF;
+}
+
+.kanban-column[data-id="3"]::after{
+    background-color: #FBB027;
+}
+
+.kanban-column[data-id="4"]::after{
+    background-color: #3082F6;
+}
+
+.kanban-column[data-id="5"]::after{
+    background-color: #29AB6B;
+}
+
+/* TITULO COLUNA */
+
+.kanban-title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.kanban-title h2{
+    font-size: 18px;
+    font-weight: 600;
+    color: #4B5563;
+}
+
+.kanban-column[data-id="1"] h2 i{
+    color: #F35E77;
+}
+
+.kanban-column[data-id="2"] h2 i{
+    color: #8451DF;
+}
+
+.kanban-column[data-id="3"] h2 i{
+    color: #FBB027;
+}
+
+.kanban-column[data-id="4"] h2 i{
+    color: #3082F6;
+}
+
+.kanban-column[data-id="5"] h2 i{
+    color: #29AB6B;
+}
+
+.add-card{
+    border: none;
+    background: transparent;
+    cursor: pointer;
+
+    font-size: 22px;
+    color: #4B5563;
+
+    transition: 0.2s;
+}
+
+.add-card:hover{
+    transform: scale(1.1);
+}
+
+/* CARDS */
+
+.kanban-cards{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    flex: 1;
+    overflow-y: auto;
+}
+
+.kanban-card{
+    background: #FFFFFF;
+    border-radius: 14px;
+
+    padding: 12px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    cursor: grab;
+
+    box-shadow:
+        0 4px 10px rgba(0,0,0,0.06);
+
+    transition: 0.2s;
+}
+
+.kanban-card:hover{
+    transform: translateY(-2px);
+}
+
+.card-title{
+    font-size: 15px;
+    color: #111827;
+}
+
+/* BADGES */
+
+.badge{
+    width: fit-content;
+
+    padding: 4px 12px;
+
+    border-radius: 999px;
+
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.badge.high{
+    background: #FEE2E2;
+    color: #EF4444;
+}
+
+.badge.medium{
+    background: #FEF3C7;
+    color: #D97706;
+}
+
+.badge.low{
+    background: #DCFCE7;
+    color: #22C55E;
+}
+
+/* INFOS CARD */
+
+.card-infos{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-icons{
+    display: flex;
+    gap: 16px;
+}
+
+.card-icons p{
+    color: #6B7280;
+}
+
+.card-icons i{
+    color: #A8A8AA;
+}
+
+.user img{
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* DRAG */
+
+.dragging{
+    opacity: .5;
+}
+
+.cards-hover{
+    background-color: #EAEFFA;
+    border-radius: 8px;
+}
+
+/* SCROLLBAR */
+
+*::-webkit-scrollbar{
+    width: 8px;
+    height: 8px;
+}
+
+*::-webkit-scrollbar-track{
+    background: #E9E6F4;
+    border-radius: 999px;
+}
+
+*::-webkit-scrollbar-thumb{
+    background: #CAC2EB;
+    border-radius: 999px;
+}
+
+*::-webkit-scrollbar-thumb:hover{
+    background: #B9AFE3;
+}

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="src/css/styles.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer" />
+
+    <title>Kanban Project Manager</title>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- HEADER -->
+        <header class="header">
+            <div class="header-logo">
+                <i class="fa-solid fa-table-columns"></i>
+            </div>
+
+            <div class="header-content">
+                <h1>Quadro Kanban</h1>
+                <p>Acompanhe o progresso das tarefas em tempo real</p>
+            </div>
+        </header>
+
+        <!-- KANBAN -->
+        <section class="kanban">
+
+            <!-- COLUMN 1 -->
+            <section class="kanban-column" data-id="1">
+
+                <div class="kanban-title">
+                    <h2>
+                        <i class="fa-regular fa-clock"></i>
+                        Pendente
+                    </h2>
+
+                    <button class="add-card" aria-label="Adicionar tarefa">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                </div>
+
+                <div class="kanban-cards">
+
+                    <article class="kanban-card" draggable="true">
+
+                        <div class="badge low">
+                            Baixa prioridade
+                        </div>
+
+                        <p class="card-title">
+                            Revisar documentação do projeto
+                        </p>
+
+                        <div class="card-infos">
+
+                            <div class="card-icons">
+                                <p>
+                                    <i class="fa-regular fa-comment"></i>
+                                    3
+                                </p>
+
+                                <p>
+                                    <i class="fa-solid fa-paperclip"></i>
+                                    2
+                                </p>
+                            </div>
+
+                            <div class="user">
+                                <img src="src/images/avatar (1).png" alt="Avatar do usuário">
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- COLUMN 2 -->
+            <section class="kanban-column" data-id="2">
+
+                <div class="kanban-title">
+                    <h2>
+                        <i class="fa-solid fa-display"></i>
+                        Em Front-end
+                    </h2>
+
+                    <button class="add-card" aria-label="Adicionar tarefa">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                </div>
+
+                <div class="kanban-cards">
+
+                    <article class="kanban-card" draggable="true">
+
+                        <div class="badge high">
+                            Alta prioridade
+                        </div>
+
+                        <p class="card-title">
+                            Desenvolver componente de Kanban Drag & Drop
+                        </p>
+
+                        <div class="card-infos">
+
+                            <div class="card-icons">
+                                <p>
+                                    <i class="fa-regular fa-comment"></i>
+                                    4
+                                </p>
+
+                                <p>
+                                    <i class="fa-solid fa-paperclip"></i>
+                                    3
+                                </p>
+                            </div>
+
+                            <div class="user">
+                                <img src="src/images/avatar.png" alt="Avatar do usuário">
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- COLUMN 3 -->
+            <section class="kanban-column" data-id="3">
+
+                <div class="kanban-title">
+                    <h2>
+                        <i class="fa-solid fa-gear"></i>
+                        Em Back-end
+                    </h2>
+
+                    <button class="add-card" aria-label="Adicionar tarefa">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                </div>
+
+                <div class="kanban-cards">
+
+                    <article class="kanban-card" draggable="true">
+
+                        <div class="badge medium">
+                            Média prioridade
+                        </div>
+
+                        <p class="card-title">
+                            Desenvolver API de notificações
+                        </p>
+
+                        <div class="card-infos">
+
+                            <div class="card-icons">
+                                <p>
+                                    <i class="fa-regular fa-comment"></i>
+                                    8
+                                </p>
+
+                                <p>
+                                    <i class="fa-solid fa-paperclip"></i>
+                                    4
+                                </p>
+                            </div>
+
+                            <div class="user">
+                                <img src="src/images/avatar (2).png" alt="Avatar do usuário">
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- COLUMN 4 -->
+            <section class="kanban-column" data-id="4">
+
+                <div class="kanban-title">
+                    <h2>
+                        <i class="fa-solid fa-flask"></i>
+                        Em Teste
+                    </h2>
+
+                    <button class="add-card" aria-label="Adicionar tarefa">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                </div>
+
+                <div class="kanban-cards">
+
+                    <article class="kanban-card" draggable="true">
+
+                        <div class="badge medium">
+                            Média prioridade
+                        </div>
+
+                        <p class="card-title">
+                            Testar responsividade mobile
+                        </p>
+
+                        <div class="card-infos">
+
+                            <div class="card-icons">
+                                <p>
+                                    <i class="fa-regular fa-comment"></i>
+                                    6
+                                </p>
+
+                                <p>
+                                    <i class="fa-solid fa-paperclip"></i>
+                                    3
+                                </p>
+                            </div>
+
+                            <div class="user">
+                                <img src="src/images/avatar (3).png" alt="Avatar do usuário">
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- COLUMN 5 -->
+            <section class="kanban-column" data-id="5">
+
+                <div class="kanban-title">
+                    <h2>
+                        <i class="fa-regular fa-circle-check"></i>
+                        Concluído
+                    </h2>
+
+                    <button class="add-card" aria-label="Adicionar tarefa">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                </div>
+
+                <div class="kanban-cards">
+
+                    <article class="kanban-card" draggable="true">
+
+                        <div class="badge low">
+                            Baixa prioridade
+                        </div>
+
+                        <p class="card-title">
+                            Padronização de componentes
+                        </p>
+
+                        <div class="card-infos">
+
+                            <div class="card-icons">
+                                <p>
+                                    <i class="fa-regular fa-comment"></i>
+                                    5
+                                </p>
+
+                                <p>
+                                    <i class="fa-solid fa-paperclip"></i>
+                                    1
+                                </p>
+                            </div>
+
+                            <div class="user">
+                                <img src="src/images/avatar.png" alt="Avatar do usuário">
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <script src="src/javascript/script.js"></script>
+
+</body>
+</html>
